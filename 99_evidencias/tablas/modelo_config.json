@@ -4,7 +4,7 @@
   "maxDepth": 8,
   "seed": 42,
   "particion": "80/20 estratificada",
-  "umbral": 0.6,
+  "umbral": 0.7,
   "features": [
     "V1",
     "V2",
