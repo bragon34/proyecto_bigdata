@@ -2,7 +2,7 @@
   {
     "fuente": "F1_kaggle_creditcard",
     "url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
-    "fecha_descarga": "2026-12-17T17:15:22",
+    "fecha_descarga": "2026-12-18T16:48:51",
     "archivo": "creditcard.csv",
     "bytes": 150828752,
     "lineas": 284808,
@@ -12,11 +12,11 @@
   {
     "fuente": "F2_sfc_tarjetas",
     "url": "https://www.datos.gov.co/resource/h2jg-r3zg.csv?$limit=5000000",
-    "fecha_descarga": "2026-12-17T17:15:37",
+    "fecha_descarga": "2026-12-18T16:48:55",
     "archivo": "sfc_tarjetas_credito_debito.csv",
-    "bytes": 35612443,
-    "lineas": 187237,
-    "md5": "c9fee999e139d51a077dca48f70a57be",
+    "bytes": 35880513,
+    "lineas": 188648,
+    "md5": "adad06528aa170d7cfcb96b9eb184644",
     "formato": "CSV vía API REST (SODA)"
   }
 ]
